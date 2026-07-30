@@ -1,13 +1,13 @@
 import {Page, Locator} from '@playwright/test'
 
 
-interface Locators {
-    addtocartProd1          :   Locator
-    addtocartProd2          :   Locator
-    verifyProd1             :   Locator
-    verifyProd2             :   Locator
-    removeCartProd          :   Locator
-    verifyRemoveCartProd    :   Locator
+type Locators = {
+    addtocartProd1          :   Locator ;
+    addtocartProd2          :   Locator ;
+    verifyProd1             :   Locator ;
+    verifyProd2             :   Locator ;
+    removeCartProd          :   Locator ;
+    verifyRemoveCartProd    :   Locator ;
 }
 
 export class saucedemocartitemsPage {
