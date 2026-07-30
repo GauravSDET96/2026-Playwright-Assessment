@@ -1,10 +1,10 @@
 import {Page, Locator} from '@playwright/test'
 
-interface Locators {
-    usernameInput   :   Locator
-    passwordInput   :   Locator
-    loginBtn        :   Locator
-    successPage     :   Locator
+type  Locators  = {
+    usernameInput   :   Locator ;
+    passwordInput   :   Locator ;
+    loginBtn        :   Locator ;
+    successPage     :   Locator ;
 }
 
 export class saucedemologinflowPage {
