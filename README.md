@@ -79,4 +79,67 @@ The automation covers the core user journey of the SauceDemo application includi
 ---
 
 
+# Trace Viewer
+
+Run tests with trace enabled
+
+```bash
+npx playwright test --trace on
+```
+
+Open the trace
+
+```bash
+npx playwright show-trace trace.zip
+```
+
+---
+
+# Useful Commands
+
+Check Playwright version
+
+```bash
+npx playwright --version
+```
+
+Install browsers
+
+```bash
+npx playwright install
+```
+
+Update Playwright
+
+```bash
+npm install -D @playwright/test@latest
+npx playwright install
+```
+
+List available projects
+
+```bash
+npx playwright test --list
+```
+
+Run tests with only one worker
+
+```bash
+npx playwright test --workers=1
+```
+
+Run failed tests only
+
+```bash
+npx playwright test --last-failed
+```
+
+Repeat tests
+
+```bash
+npx playwright test --repeat-each=5
+```
+
+---
+
 ## Author :: Gaurav Kumar Mitra
