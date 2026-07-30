@@ -95,7 +95,7 @@ npx playwright show-trace trace.zip
 
 ---
 
-# Useful Commands
+# Execution Commands
 
 Check Playwright version
 
