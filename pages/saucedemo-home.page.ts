@@ -1,24 +1,24 @@
 import {Page, Locator} from '@playwright/test'
 
-interface Locators {
-    userNameInput       :   Locator
-    passWordInput       :   Locator
-    loginBtn            :   Locator
-    productAddToCart    :   Locator
-    shoppingCartLink    :   Locator
-    verifyProductCart   :   Locator
-    checkoutBtn         :   Locator
-    firstNameInput      :   Locator
-    lastNameInput       :   Locator
-    postalCodeInput     :   Locator
-    continueBtn         :   Locator
-    ProductLink         :   Locator
-    subtotalLabel       :   Locator
-    finishBtn           :   Locator
-    orderCompleteHeader :   Locator
-    backToProductBtn    :   Locator
-    openMenuBtn         :   Locator
-    logoutSliderLink    :   Locator
+type  Locators = {
+    userNameInput       :   Locator ;
+    passWordInput       :   Locator ;
+    loginBtn            :   Locator ;
+    productAddToCart    :   Locator ;
+    shoppingCartLink    :   Locator ;
+    verifyProductCart   :   Locator ;
+    checkoutBtn         :   Locator ;
+    firstNameInput      :   Locator ;
+    lastNameInput       :   Locator ;
+    postalCodeInput     :   Locator ;
+    continueBtn         :   Locator ;
+    ProductLink         :   Locator ;
+    subtotalLabel       :   Locator ;
+    finishBtn           :   Locator ;
+    orderCompleteHeader :   Locator ;
+    backToProductBtn    :   Locator ;
+    openMenuBtn         :   Locator ;
+    logoutSliderLink    :   Locator ;
 }
 
 export class SaucedemoPage {
