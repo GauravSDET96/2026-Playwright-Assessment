@@ -1,12 +1,12 @@
 import {Page, Locator} from '@playwright/test'
 
-interface Locators {
-    firstnameInput      :   Locator
-    lastnameInput       :   Locator
-    postalcodeInput     :   Locator
-    continueBtn         :   Locator
-    finshBtn            :   Locator
-    orderPlaced         :   Locator
+type  Locators = {
+    firstnameInput      :   Locator ;
+    lastnameInput       :   Locator ;
+    postalcodeInput     :   Locator ;
+    continueBtn         :   Locator ;
+    finshBtn            :   Locator ; 
+    orderPlaced         :   Locator ;
 }
 
 export class saucedemooderplacedPage {
